@@ -2,14 +2,15 @@
 <html lang="tr">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>İletişim | ECT Temizlik</title>
-    <meta name="description" content="ECT Temizlik iletişim bilgileri. Bize ulaşın, teklif alın.">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>İletişim ve Teklif Al | Sakarya ECT Temizlik Şirketi</title>
+    <meta name="description" content="Sakarya Adapazarı merkezli ECT Temizlik ile telefon veya iletişim formu üzerinden hemen ulaşın. Ev, ofis, merdiven ve site temizliği için hızlı teklif alın.">
     <meta name="keywords" content="ect temizlik iletişim, sakarya temizlik şirketi telefonu, adapazarı temizlik telefon numarası, temizlik fiyat teklifi al">
     <meta name="author" content="ECT Temizlik">
     <meta name="robots" content="index, follow">
-    <meta property="og:title" content="İletişim | ECT Temizlik">
-    <meta property="og:description" content="ECT Temizlik iletişim bilgileri. Bize ulaşın, teklif alın.">
+    <link rel="canonical" href="https://www.evimizcoktemiz.com/contact.html">
+    <meta property="og:title" content="İletişim ve Teklif Al | Sakarya ECT Temizlik Şirketi">
+    <meta property="og:description" content="Sakarya Adapazarı merkezli ECT Temizlik ile telefon veya iletişim formu üzerinden hemen ulaşın. Ev, ofis, merdiven ve site temizliği için hızlı teklif alın.">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://www.evimizcoktemiz.com/contact.html">
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
@@ -29,9 +30,14 @@
             border: 1px solid rgba(0, 229, 255, 0.1);
             height: 100%;
         }
-        .contact-info-card h3 {
-            margin-bottom: 2rem;
+        .contact-info-card h2,
+        .contact-form h2 {
+            font-size: 1.5rem;
+            margin-bottom: 1.5rem;
             color: var(--color-primary);
+        }
+        .contact-info-card h2 {
+            margin-bottom: 2rem;
         }
         .info-item {
             display: flex;
@@ -51,7 +57,12 @@
             border-radius: 50%;
             flex-shrink: 0;
         }
-        .info-text h4 {
+        .info-text {
+            min-width: 0;
+            overflow-wrap: anywhere;
+        }
+        .info-text h3 {
+            font-size: 1.1rem;
             margin-bottom: 0.25rem;
             color: var(--color-text-dark);
         }
@@ -90,7 +101,7 @@
         .form-control:focus {
             outline: none;
             border-color: var(--color-primary);
-            box-shadow: var(--neon-glow);
+            box-shadow: 0 0 0 3px rgba(25, 135, 84, 0.2);
         }
         textarea.form-control {
             resize: vertical;
@@ -129,7 +140,7 @@
     <nav class="navbar">
         <div class="container nav-container">
             <a href="index.html" class="nav-logo">
-                <img src="assets/images/logo.png" alt="ECT Temizlik Logo">
+                <img src="assets/images/logo.png" alt="ECT Temizlik Sakarya Profesyonel Temizlik Şirketi Logosu" width="64" height="64" decoding="async">
                 <span class="nav-brand-text">ECT <span>Temizlik</span></span>
             </a>
             <button class="mobile-menu-btn" aria-label="Menüyü Aç">☰</button>
@@ -137,6 +148,8 @@
                 <li><a href="index.html">Ana Sayfa</a></li>
                 <li><a href="about.html">Hakkımızda</a></li>
                 <li><a href="services.html">Hizmetlerimiz</a></li>
+                <li><a href="sss.html">SSS</a></li>
+                <li><a href="blog.html">Rehber</a></li>
                 <li><a href="contact.html" class="active">İletişim</a></li>
                 <li class="nav-cta-item">
                     <a href="contact.html" class="nav-cta-btn">
@@ -162,12 +175,12 @@
             <div class="contact-wrapper">
                 
                 <div class="contact-info-card">
-                    <h3>İletişim Bilgilerimiz</h3>
+                    <h2>İletişim Bilgilerimiz</h2>
                     
                     <div class="info-item">
                         <div class="info-icon">📍</div>
                         <div class="info-text">
-                            <h4>Adres</h4>
+                            <h3>Adres</h3>
                             <p>Karaman Mahallesi, Sahra Caddesi<br>Mavi İş Merkezi, Adapazarı / Sakarya</p>
                         </div>
                     </div>
@@ -175,30 +188,30 @@
                     <div class="info-item">
                         <div class="info-icon">📞</div>
                         <div class="info-text">
-                            <h4>Telefon</h4>
-                            <p>+90 545 884 54 41</p>
+                            <h3>Telefon</h3>
+                            <p><a href="tel:+905458845441">+90 545 884 54 41</a></p>
                         </div>
                     </div>
                     
                     <div class="info-item">
                         <div class="info-icon">✉️</div>
                         <div class="info-text">
-                            <h4>E-Posta</h4>
-                            <p>evimizcoktemiz@gmail.com</p>
+                            <h3>E-Posta</h3>
+                            <p><a href="#contact-form" class="js-email-link" rel="nofollow">Aşağıdaki formu kullanın</a></p>
                         </div>
                     </div>
                     
                     <div class="info-item">
                         <div class="info-icon">🕒</div>
                         <div class="info-text">
-                            <h4>Çalışma Saatleri</h4>
+                            <h3>Çalışma Saatleri</h3>
                             <p>Pazartesi - Cumartesi: 08:30 - 18:30<br>Pazar: Kapalı</p>
                         </div>
                     </div>
                 </div>
 
                 <div class="contact-form">
-                    <h3>Mesaj Gönderin</h3>
+                    <h2>Mesaj Gönderin</h2>
                     <div id="form-success" style="display:none; background:#d1fae5; border:1px solid #6ee7b7; color:#065f46; padding:1rem 1.25rem; border-radius:10px; margin-bottom:1.5rem; font-weight:500;">
                         ✅ Mesajınız başarıyla gönderildi! En kısa sürede size dönüş yapacağız.
                     </div>
@@ -215,7 +228,7 @@
                         </div>
                         <div class="form-group">
                             <label for="email">E-Posta Adresiniz</label>
-                            <input type="email" id="email" name="E_Posta" class="form-control" placeholder="ornek@email.com" required>
+                            <input type="email" id="email" name="E_Posta" class="form-control" placeholder="E-posta adresinizi yazınız" required>
                         </div>
                         <div class="form-group">
                             <label for="service">İlgilendiğiniz Hizmet</label>
@@ -247,22 +260,38 @@
             <div class="footer-grid">
                 <div class="footer-brand">
                     <h3>ECT Temizlik</h3>
-                    <p>Temizlikte profesyonel çözüm ortağınız. Yaşam alanlarınızı güzelleştiriyoruz.</p>
+                    <p>Sakarya ve ilçelerinde temizlikte profesyonel çözüm ortağınız. Yaşam alanlarınızı güzelleştiriyoruz.</p>
                 </div>
                 <div class="footer-links">
-                    <h4>Hızlı Menü</h4>
+                    <h4>Hızlı Menü &amp; Hizmetler</h4>
                     <ul>
                         <li><a href="index.html">Ana Sayfa</a></li>
                         <li><a href="about.html">Hakkımızda</a></li>
-                        <li><a href="services.html">Hizmetlerimiz</a></li>
-                        <li><a href="contact.html">İletişim</a></li>
+                        <li><a href="services.html">Tüm Hizmetler</a></li>
+                        <li><a href="ev-temizligi.html">Ev Temizliği</a></li>
+                        <li><a href="ofis-temizligi.html">Ofis Temizliği</a></li>
+                        <li><a href="insaat-sonrasi-temizlik.html">İnşaat Sonrası Temizlik</a></li>
+                        <li><a href="merdiven-temizligi.html">Merdiven Temizliği</a></li>
+                        <li><a href="site-yonetimi.html">Site Yönetimi</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Hizmet Bölgeleri &amp; Rehber</h4>
+                    <ul>
+                        <li><a href="adapazari-temizlik-sirketi.html">Adapazarı Temizlik</a></li>
+                        <li><a href="serdivan-temizlik-sirketi.html">Serdivan Temizlik</a></li>
+                        <li><a href="erenler-temizlik-sirketi.html">Erenler Temizlik</a></li>
+                        <li><a href="sapanca-temizlik-sirketi.html">Sapanca Temizlik</a></li>
+                        <li><a href="sss.html">Sıkça Sorulan Sorular</a></li>
+                        <li><a href="blog.html">Temizlik Rehberi</a></li>
+                        <li><a href="contact.html">İletişim &amp; Teklif Al</a></li>
                     </ul>
                 </div>
                 <div class="footer-contact">
                     <h4>İletişim</h4>
                     <p>Adres: Karaman Mah. Sahra Cad. Mavi İş Merkezi, Adapazarı / Sakarya</p>
-                    <p>Email: evimizcoktemiz@gmail.com</p>
-                    <p>Telefon: +90 545 884 54 41</p>
+                    <p>E-posta: <a href="contact.html" class="js-email-link" rel="nofollow">İletişim Formu</a></p>
+                    <p>Telefon: <a href="tel:+905458845441">+90 545 884 54 41</a></p>
                 </div>
             </div>
             <div class="footer-bottom">

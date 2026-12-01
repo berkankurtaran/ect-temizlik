@@ -53,7 +53,21 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     }
 
-    // Hizmetler 3-Tab Switching (Bireysel / Kurumsal / Özel)
+    // Spam botlarından korumalı tıklanabilir e-posta oluşturma
+    const emailLinks = document.querySelectorAll('.js-email-link');
+    if (emailLinks.length > 0) {
+        const user = ['evimiz', 'cok', 'temiz'].join('');
+        const domain = ['gmail', 'com'].join('.');
+        const address = user + String.fromCharCode(64) + domain;
+        const protocol = ['mai', 'lto:'].join('');
+        emailLinks.forEach(link => {
+            link.setAttribute('href', protocol + address);
+            link.textContent = address;
+            link.removeAttribute('rel');
+        });
+    }
+
+        // Hizmetler 3-Tab Switching (Bireysel / Kurumsal / Özel)
     const tabBtns = document.querySelectorAll('.pro-tab-btn');
     const tabPanels = document.querySelectorAll('.pro-tab-panel');
 
@@ -76,6 +90,19 @@ document.addEventListener('DOMContentLoaded', () => {
                 if (activePanel) {
                     activePanel.classList.add('active');
                 }
+            });
+        });
+    }
+
+    // SSS Akordeon Kontrolü
+    const faqQuestions = document.querySelectorAll('.faq-question');
+    if (faqQuestions.length > 0) {
+        faqQuestions.forEach(btn => {
+            btn.addEventListener('click', () => {
+                const item = btn.closest('.faq-item');
+                if (!item) return;
+                const isOpen = item.classList.toggle('open');
+                btn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
             });
         });
     }
